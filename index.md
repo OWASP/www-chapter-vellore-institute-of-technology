@@ -15,7 +15,7 @@ We majorly indulge in sharing our knowledge through our blogs (both on Medium as
 With a strength of more than 100 active contributors, we have actually mentored more than 1500 students, completed 4 projects, and successfully conducted more than 50 events in our community of more than 750 members. Our organization stands with a Chapter Leader, Chapter Manager, Secretary and the subordinating heads of various departments (Technical, Web-development, Design, and Operations). Each member is assigned certain roles and they regularly contribute to the development and growth of the chapter.
 
 ## Participation
-The Open Web Application Security Project (OWASP) is a nonprofit foundation that works to improve the security of software. All of our projects ,tools, documents, forums, and chapters are free and open to anyone interested in improving application security. 
+The Open Worldwide Application Security Project (OWASP) is a nonprofit foundation that works to improve the security of software. All of our projects ,tools, documents, forums, and chapters are free and open to anyone interested in improving application security. 
 
 ## Monthly webinars
 <b>Call For Speakers</b><br>
